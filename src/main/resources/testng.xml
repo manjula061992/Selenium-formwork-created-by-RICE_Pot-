@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Salesforce Login Automation Suite" parallel="false" verbose="2">
+    <test name="Valid Login Tests">
+        <classes>
+            <class name="com.salesforce.tests.ValidLoginTests"/>
+        </classes>
+    </test>
+
+    <test name="Invalid Login Tests">
+        <classes>
+            <class name="com.salesforce.tests.InvalidLoginTests"/>
+        </classes>
+    </test>
+</suite>
